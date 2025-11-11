@@ -1,7 +1,7 @@
 import cv2
 import matplotlib.pyplot as plt
 # Read image in color (BGR format)
-image = cv2.imread('/Users/mvssdineshkumar/Downloads/standard_test_images/lena_color_512.tif')
+image = cv2.imread('')
 # Check if image is loaded
 if image is None:
     print("Error: Image not found.")

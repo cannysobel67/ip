@@ -3,14 +3,11 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read the input image
-image = cv2.imread('/Users/mvssdineshkumar/Desktop/ele.jpg')
-
+image = cv2.imread('/Users/mvssdineshkumar/Desktop/hough.jpeg')
 if image is None:
     print("Error: Image not found. Check the file path.")
 else:
    
-
-
     # Detect edges using Canny
     edges = cv2.Canny(image, 50, 150, apertureSize=3)
 
@@ -54,3 +51,4 @@ else:
 
     plt.tight_layout()
     plt.show()
+

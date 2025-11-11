@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-image = cv2.imread('/Users/mvssdineshkumar/Downloads/standard_test_images/lena_color_512.tif')
+image = cv2.imread('')
 
 if image is None:
     print("Error: Image not found. Check the file path or name.")
@@ -9,7 +9,6 @@ else:
     cv2.imshow("Original Image", image)
     cv2.waitKey(0)
     cv2.destroyAllWindows()
-
     print("Image Shape (rows, cols, channels):", image.shape)
     print("Image Size (total pixels):", image.size)
     print("Image Data Type:", image.dtype)

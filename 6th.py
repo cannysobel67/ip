@@ -3,8 +3,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read images
-im1 = cv2.imread('/Users/mvssdineshkumar/Downloads/standard_test_images/lena_color_512.tif')
-im2 = cv2.imread('/Users/mvssdineshkumar/Downloads/standard_test_images/mandril_color.tif')
+im1 = cv2.imread('')
+im2 = cv2.imread('')
 
 # Bitwise operations
 b1 = cv2.bitwise_and(im1, im2)

@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read image
-image = cv2.imread('/Users/mvssdineshkumar/Downloads/standard_test_images/lena_color_512.tif')
+image = cv2.imread('/Users/mvssdineshkumar/Desktop/ipi.png')
 if image is None:
     print("Error: Image not found. Check the file path or name.")
 else:

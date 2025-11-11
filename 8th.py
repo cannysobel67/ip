@@ -2,7 +2,7 @@ import cv2
 import matplotlib.pyplot as plt
 
 # Read the image in grayscale
-image = cv2.imread('/Users/mvssdineshkumar/Downloads/standard_test_images/lena_color_512.tif', 0)
+image = cv2.imread('', 0)
 
 # Check if image is loaded
 if image is None:
